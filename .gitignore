@@ -36,3 +36,6 @@ backend/mediclear.db
 .vscode/
 .idea/
 *.swp
+
+logs/
+*.log
